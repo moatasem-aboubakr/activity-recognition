@@ -1,0 +1,12 @@
+/.venv*/
+/data/
+/tmp/
+/reproduction/
+/results/*/*.pt
+/DSAI308_Project.pdf
+__pycache__/
+*.py[cod]
+.env*
+.ipynb_checkpoints/
+.vscode/
+.DS_Store

@@ -1,0 +1,25 @@
+{
+  "device": "NVIDIA GeForce RTX 5090 Laptop GPU",
+  "torch": "2.11.0+cu128",
+  "models": {
+    "LSTM": {
+      "config": 5,
+      "clean": 0.8907782198351453,
+      "noise": 0.8929608112973485,
+      "jitter": true
+    },
+    "GRU": {
+      "config": 4,
+      "clean": 0.9241606370773954,
+      "noise": 0.9199690018349299,
+      "jitter": false
+    },
+    "TCN": {
+      "config": 4,
+      "clean": 0.9212601694227415,
+      "noise": 0.8983483121551614,
+      "jitter": false
+    }
+  },
+  "deployment": "GRU"
+}
